@@ -9,6 +9,7 @@ libuv c++ wrapper library.
 HOW TO
 ------
 Basic sequence for calling APIs is as follows.
+
 1. Open a context by calling UvContext::open(). Context must be always opened before all APis.
 2. Initialize a handle object calling init() you want to use(for example, UvTcp::init() )
 3. Call APIs for your logic.
